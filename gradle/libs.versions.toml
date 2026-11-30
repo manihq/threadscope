@@ -1,0 +1,24 @@
+# Versions verified against official release notes in November 2026.
+[versions]
+agp = "9.4.0"                 # requires Gradle 9.6.0+, JDK 17+
+kotlin = "2.4.20"
+coroutines = "1.11.0"
+junit4 = "4.13.2"
+turbine = "1.2.1"
+mockk = "1.14.9"
+mavenPublish = "0.34.0"
+
+compileSdk = "36"
+minSdk = "23"
+
+[libraries]
+kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "coroutines" }
+kotlinx-coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "coroutines" }
+junit4 = { module = "junit:junit", version.ref = "junit4" }
+turbine = { module = "app.cash.turbine:turbine", version.ref = "turbine" }
+mockk = { module = "io.mockk:mockk", version.ref = "mockk" }
+
+# Build-logic classpath
+android-gradle-plugin = { module = "com.android.tools.build:gradle", version.ref = "agp" }
+kotlin-gradle-plugin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
+maven-publish-gradle-plugin = { module = "com.vanniktech:gradle-maven-publish-plugin", version.ref = "mavenPublish" }
